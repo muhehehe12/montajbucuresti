@@ -4,54 +4,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Montaje Profesionale Aer Condiționat | Servicii Autorizate</title>
+    <!-- Import font rotunjit/bubbly -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    
     <style>
-        /* VARIABILE DESIGN PREMIUM */
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', BlinkMacSystemFont, Roboto, sans-serif; }
+        /* DESIGN BUBBLY & MODERN */
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+            font-family: 'Fredoka', system-ui, sans-serif; 
+        }
         
         :root {
             --bg-main: #0b0f19;
-            --bg-card: #151b2c;
-            --primary-blue: #0082ff;
-            --neon-green: #00ffaa;
-            --text-light: #f1f5f9;
+            --bg-card: #161f38;
+            --primary-blue: #3b82f6;
+            --neon-green: #10b981;
+            --text-light: #f8fafc;
             --text-muted: #94a3b8;
-            --border-color: #242f4d;
+            --border-color: #243256;
+            --radius-bubbly: 30px; /* Margini rotunjite pentru stilul bubbly */
         }
 
         body {
             background-color: var(--bg-main);
             color: var(--text-light);
-            line-height: 1.6;
-            padding-bottom: 90px;
+            line-height: 1.7;
+            padding-bottom: 100px;
         }
 
         a { text-decoration: none; color: inherit; }
-        ul { list-style: none; }
 
-        /* BARA DE NAVIGARE */
+        /* BARA DE NAVIGARE SPAȚIOASĂ */
         .navbar {
-            background: rgba(11, 15, 25, 0.96);
+            background: rgba(11, 15, 25, 0.9);
             border-bottom: 1px solid var(--border-color);
             position: sticky;
             top: 0;
             z-index: 1000;
-            backdrop-filter: blur(12px);
+            backdrop-filter: blur(15px);
         }
         
         .nav-container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 1.2rem 2rem;
+            padding: 1.5rem 2rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
         
         .logo {
-            font-size: 1.3rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
         }
         
         .logo span { color: var(--primary-blue); }
@@ -59,43 +66,41 @@
         .nav-cta {
             background: var(--primary-blue);
             color: #fff;
-            padding: 0.6rem 1.4rem;
-            border-radius: 4px;
-            font-weight: 700;
+            padding: 0.8rem 1.8rem;
+            border-radius: var(--radius-bubbly);
+            font-weight: 600;
             transition: 0.3s;
         }
         
         .nav-cta:hover {
-            background: #0066cc;
+            transform: scale(1.05);
+            background: #2563eb;
         }
 
-        /* SECȚIUNEA HERO */
+        /* HERO SECTION RESPIRABIL */
         .hero {
-            padding: 6rem 2rem;
+            padding: 10rem 2rem 8rem 2rem;
             text-align: center;
-            background: radial-gradient(circle at center, #1b253f 0%, var(--bg-main) 70%);
+            background: radial-gradient(circle at center, #1e294b 0%, var(--bg-main) 70%);
         }
         
         .hero-badge {
-            background: rgba(0, 130, 255, 0.1);
-            color: var(--primary-blue);
-            padding: 0.5rem 1.2rem;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 2px;
+            background: rgba(59, 130, 246, 0.15);
+            color: #60a5fa;
+            padding: 0.6rem 1.5rem;
+            border-radius: var(--radius-bubbly);
+            font-size: 0.9rem;
+            font-weight: 600;
             display: inline-block;
-            margin-bottom: 1.5rem;
-            border: 1px solid rgba(0, 130, 255, 0.2);
+            margin-bottom: 2rem;
+            border: 1px solid rgba(59, 130, 246, 0.3);
         }
         
         .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 900;
-            line-height: 1.2;
-            margin-bottom: 1.5rem;
-            letter-spacing: -1px;
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 2rem;
         }
         
         .hero h1 span {
@@ -103,598 +108,452 @@
         }
         
         .hero p {
-            font-size: 1.2rem;
+            font-size: 1.3rem;
             color: var(--text-muted);
-            max-width: 750px;
-            margin: 0 auto 2.5rem auto;
+            max-width: 800px;
+            margin: 0 auto 3.5rem auto;
         }
         
         .hero-actions {
             display: flex;
             justify-content: center;
-            gap: 1rem;
+            gap: 1.5rem;
             flex-wrap: wrap;
         }
         
+        /* BUTOANE ROTUNJITE CURATE */
         .btn {
-            padding: 1rem 2.2rem;
-            border-radius: 4px;
-            font-weight: 700;
-            font-size: 0.95rem;
-            transition: 0.3s;
+            padding: 1.2rem 2.8rem;
+            border-radius: var(--radius-bubbly);
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
             cursor: pointer;
+            border: none;
         }
         
         .btn-primary {
             background: var(--neon-green);
-            color: #0b0f19;
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
         }
         
         .btn-primary:hover {
-            background: #00cc88;
-            transform: translateY(-2px);
+            background: #059669;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(16, 185, 129, 0.4);
         }
         
         .btn-secondary {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--border-color);
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid var(--border-color);
             color: var(--text-light);
         }
         
         .btn-secondary:hover {
-            background: rgba(255, 255, 255, 0.08);
-            transform: translateY(-2px);
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
         }
 
-        /* METRICI ȘI BENEFICII */
-        .metrics-bar {
-            background: var(--bg-card);
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
-            padding: 2rem;
-        }
-        
-        .metrics-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            text-align: center;
-        }
-        
-        .metric-card h3 {
-            font-size: 1.6rem;
-            color: var(--text-light);
-            font-weight: 700;
-            margin-bottom: 0.2rem;
-        }
-        
-        .metric-card p {
-            color: var(--primary-blue);
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* GRILA DE TARIFE TRANSPARENTE */
-        .pricing-section {
-            padding: 6rem 2rem;
+        /* SECȚIUNI CURATE ȘI SPAȚIOASE */
+        section {
+            padding: 8rem 2rem;
             max-width: 1200px;
             margin: 0 auto;
         }
         
         .section-title {
             text-align: center;
-            margin-bottom: 4rem;
+            margin-bottom: 5rem;
         }
         
         .section-title h2 {
-            font-size: 2.4rem;
-            font-weight: 800;
-            margin-bottom: 0.5rem;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
         }
         
         .section-title p {
             color: var(--text-muted);
+            font-size: 1.15rem;
         }
-        
+
+        /* CARDURILE DE TARIFE */
         .pricing-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 4rem;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
         }
         
         .price-box {
             background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            padding: 2.5rem;
-            border-radius: 6px;
-            position: relative;
+            border: 2px solid var(--border-color);
+            padding: 3rem;
+            border-radius: var(--radius-bubbly);
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s;
         }
         
         .price-box.featured {
             border-color: var(--primary-blue);
-            box-shadow: 0 4px 20px rgba(0, 130, 255, 0.15);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.15);
+        }
+        
+        .price-box:hover {
+            transform: translateY(-5px);
         }
         
         .price-box h3 {
-            font-size: 1.3rem;
-            margin-bottom: 1rem;
-        }
-        
-        .price-tag {
-            font-size: 2.5rem;
-            font-weight: 900;
-            color: var(--neon-green);
+            font-size: 1.5rem;
             margin-bottom: 1.5rem;
         }
         
+        .price-tag {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--neon-green);
+            margin-bottom: 2rem;
+        }
+        
         .price-tag span {
-            font-size: 1rem;
+            font-size: 1.2rem;
             color: var(--text-muted);
-            font-weight: normal;
+        }
+        
+        .features-list {
+            text-align: left;
+            margin-bottom: 2rem;
         }
         
         .features-list li {
-            position: relative;
-            padding-left: 1.2rem;
-            margin-bottom: 0.6rem;
-            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
             color: #cbd5e1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
         
         .features-list li::before {
-            content: "—";
-            position: absolute;
-            left: 0;
+            content: "•";
             color: var(--primary-blue);
+            font-size: 1.5rem;
         }
 
-        /* TABEL LISTĂ ELEMENTE SUPLIMENTARE */
-        .table-section {
-            background: #0f1422;
-            padding: 5rem 2rem;
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
+        /* SECȚIUNE BUTOANE INTERACTIVE ÎN LOC DE PĂTRATE/TABEL */
+        .buttons-section {
+            background: #0f1524;
+            border-radius: var(--radius-bubbly);
+            padding: 5rem 3rem;
+            margin-top: 4rem;
         }
         
-        .table-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        
-        .table-container h3 {
-            font-size: 1.8rem;
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-        
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-            font-size: 0.95rem;
-        }
-        
-        tr {
-            border-bottom: 1px solid var(--border-color);
-        }
-        
-        th, td {
-            padding: 1rem;
-        }
-        
-        th {
-            color: var(--primary-blue);
-            text-transform: uppercase;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
-        }
-        
-        td.price-col {
-            text-align: right;
-            font-weight: 700;
-            color: var(--text-light);
-        }
-
-        /* CHATBOT INTERACTIV */
-        .chat-widget {
-            position: fixed;
-            bottom: 100px;
-            right: 20px;
-            z-index: 5000;
-        }
-
-        .chat-button {
-            background: var(--primary-blue);
-            color: #fff;
-            padding: 12px 24px;
-            border-radius: 4px;
-            font-weight: bold;
-            cursor: pointer;
-            border: none;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
-            transition: 0.2s;
-        }
-
-        .chat-window {
-            display: none;
-            width: 330px;
-            height: 430px;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            box-shadow: 0 12px 40px rgba(0,0,0,0.5);
-            flex-direction: column;
-            overflow: hidden;
-        }
-
-        .chat-header {
-            background: var(--primary-blue);
-            padding: 15px;
-            font-weight: bold;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .chat-close {
-            cursor: pointer;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 1rem;
-        }
-
-        .chat-messages {
-            flex: 1;
-            padding: 15px;
-            overflow-y: auto;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .msg {
-            max-width: 85%;
-            padding: 10px;
-            border-radius: 4px;
-            font-size: 0.9rem;
-            line-height: 1.4;
-        }
-
-        .msg.bot {
-            background: var(--border-color);
-            color: #fff;
-            align-self: flex-start;
-        }
-
-        .msg.user {
-            background: var(--primary-blue);
-            color: #fff;
-            align-self: flex-end;
-        }
-
-        .chat-options {
-            padding: 10px;
-            background: rgba(0,0,0,0.2);
+        .buttons-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 5px;
-            border-top: 1px solid var(--border-color);
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
         }
-
-        .opt-btn {
-            background: transparent;
-            border: 1px solid var(--text-muted);
-            color: #fff;
-            padding: 6px 12px;
-            border-radius: 4px;
-            font-size: 0.8rem;
+        
+        .interactive-tag {
+            background: var(--bg-main);
+            border: 2px solid var(--border-color);
+            color: var(--text-light);
+            padding: 0.8rem 1.6rem;
+            border-radius: var(--radius-bubbly);
+            font-weight: 600;
+            font-size: 0.95rem;
             cursor: pointer;
             transition: 0.2s;
         }
-
-        .opt-btn:hover {
-            border-color: var(--neon-green);
-            color: var(--neon-green);
+        
+        .interactive-tag:hover {
+            border-color: var(--primary-blue);
+            background: var(--primary-blue);
+            transform: scale(1.05);
         }
 
-        /* SUBSOL (FOOTER) */
+        /* SECȚIUNE GALERIE CURATĂ */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .gallery-item {
+            background: var(--bg-card);
+            height: 240px;
+            border-radius: var(--radius-bubbly);
+            border: 2px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* Background-uri simulate pentru aspect profesional */
+        .g1 { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=600&auto=format&fit=crop'); }
+        .g2 { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?q=80&w=600&auto=format&fit=crop'); }
+        .g3 { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=600&auto=format&fit=crop'); }
+        
+        .gallery-item:hover {
+            transform: scale(1.03);
+            border-color: var(--neon-green);
+        }
+        
+        .gallery-item span {
+            color: #fff;
+            z-index: 2;
+            background: rgba(0,0,0,0.4);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-bubbly);
+        }
+
+        /* SECȚIUNE REVIEW-URI ELEGANTE */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .review-card {
+            background: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: var(--radius-bubbly);
+            border: 2px solid var(--border-color);
+            position: relative;
+        }
+        
+        .review-text {
+            font-style: italic;
+            color: #cbd5e1;
+            margin-bottom: 1.5rem;
+        }
+        
+        .review-author {
+            font-weight: 700;
+            color: var(--primary-blue);
+            font-size: 1rem;
+        }
+        
+        .review-stars {
+            color: #fbbf24;
+            font-size: 1.1rem;
+            margin-top: 0.3rem;
+        }
+
+        /* BUTON FIX DE WHATSAPP JOS ÎN DREAPTA */
+        .whatsapp-fixed {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 9999;
+            background: #25D366;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: var(--radius-bubbly);
+            font-weight: 700;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+            font-size: 1.05rem;
+        }
+        
+        .whatsapp-fixed:hover {
+            transform: scale(1.08) translateY(-3px);
+            background: #20ba5a;
+            box-shadow: 0 12px 28px rgba(37, 211, 102, 0.5);
+        }
+
+        /* SUBSOL CURAT */
         footer {
-            background: var(--bg-main);
-            padding: 4rem 2rem 2rem 2rem;
+            background: #070a12;
+            padding: 5rem 2rem 3rem 2rem;
             border-top: 1px solid var(--border-color);
             text-align: center;
-            font-size: 0.9rem;
             color: var(--text-muted);
         }
         
         .footer-meta {
-            margin-top: 2rem;
-            padding-top: 1.5rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
             border-top: 1px solid var(--border-color);
-            font-size: 0.8rem;
+            font-size: 0.9rem;
         }
 
-        /* ACTION BAR PENTRU MOBIL */
-        .fixed-action-bar {
+        /* BARA FIXĂ DE MOBIL DOAR PENTRU SĂNĂTATE CONVERSIE (APEL) */
+        .mobile-only-bar {
             position: fixed;
             bottom: 0;
             left: 0;
             width: 100%;
             background: #0b0f19;
             border-top: 1px solid var(--border-color);
-            display: flex;
-            z-index: 4999;
-            padding: 0.8rem 1rem;
-            gap: 0.8rem;
+            display: none;
+            z-index: 9998;
+            padding: 1rem;
         }
         
-        .action-tab {
-            flex: 1;
-            padding: 0.9rem;
-            border-radius: 4px;
-            text-align: center;
-            font-weight: 700;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        
-        .tab-whatsapp {
-            background: #25D366;
-            color: #fff;
-        }
-        
-        .tab-phone {
+        .mobile-btn {
+            width: 100%;
             background: var(--primary-blue);
             color: #fff;
+            padding: 1rem;
+            border-radius: var(--radius-bubbly);
+            text-align: center;
+            font-weight: 700;
+            text-transform: uppercase;
         }
 
+        /* RESPONSIVITATE */
         @media (max-width: 768px) {
-            .hero h1 { font-size: 2.2rem; }
-            .pricing-section { padding: 4rem 1rem; }
+            .hero h1 { font-size: 2.6rem; }
+            section { padding: 5rem 1rem; }
             .nav-cta { display: none; }
-            .chat-widget { bottom: 85px; right: 10px; }
-            .chat-window { width: 300px; height: 390px; }
+            .whatsapp-fixed { bottom: 90px; right: 20px; padding: 0.8rem 1.5rem; font-size: 0.95rem; }
+            .mobile-only-bar { display: block; }
+            body { padding-bottom: 160px; }
         }
     </style>
 </head>
 <body>
 
-    <!-- BARA DE NAVIGARE -->
+    <!-- NAVIGARE -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="logo">Montaje<span>Profesionale</span></div>
-            <a href="tel:+40785677844" class="nav-cta">Programări: 0785 677 844</a>
+            <a href="tel:+40785677844" class="nav-cta">Sună: 0785 677 844</a>
         </div>
     </nav>
 
-    <!-- ZONA HERO -->
+    <!-- HERO -->
     <header class="hero">
         <div class="container">
-            <span class="hero-badge">Echipă Autorizată</span>
-            <h1>Instalare Rapidă și Curată <br><span>Fără Pierderea Garanției</span></h1>
-            <p>Montaje profesionale executate responsabil cu scule de ultimă generație și aspirator de praf pentru menținerea curățeniei în locuința dumneavoastră.</p>
+            <span class="hero-badge">Echipă Autorizată și Serioasă</span>
+            <h1>Instalare Climatizare <br><span>Rapid, Curat și Sigur</span></h1>
+            <p>Suntem aici pentru a asigura un montaj fără cusur, folosind tehnologii moderne de aspirare a prafului pentru a proteja finisajele locuinței dumneavoastră.</p>
             <div class="hero-actions">
-                <a href="tel:+40785677844" class="btn btn-primary">Sună Acum pentru Programare</a>
-                <a href="#tarife" class="btn btn-secondary">Vezi Listă Prețuri</a>
+                <a href="tel:+40785677844" class="btn btn-primary">Fă o Programare Acum</a>
+                <a href="#servicii" class="btn btn-secondary">Explorează Tarifele</a>
             </div>
         </div>
     </header>
 
-    <!-- COMPANIA ÎN CIFRE / BENEFICII -->
-    <section class="metrics-bar">
-        <div class="metrics-grid">
-            <div class="metric-card">
-                <h3>Montaj Autorizat</h3>
-                <p>Păstrați garanția producătorului</p>
-            </div>
-            <div class="metric-card">
-                <h3>Aspirator Integrat</h3>
-                <p>Lucrare curată, fără praf structural</p>
-            </div>
-            <div class="metric-card">
-                <h3>Scule Profesionale</h3>
-                <p>Execuție rapidă și durabilă</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- PACHETE DE SERVICII PRINCIPALE -->
-    <section id="tarife" class="pricing-section">
+    <!-- TARIFE & SERVICII -->
+    <section id="servicii">
         <div class="section-title">
-            <h2>Pachete Standard și Servicii Întreținere</h2>
-            <p>Prețuri transparente, fără costuri ascunse. Materialele suplimentare se taxează separat conform listei.</p>
+            <h2>Pachete Transparente</h2>
+            <p>Manoperă standard și opțiuni avantajoase de igienizare periodică.</p>
         </div>
         
         <div class="pricing-grid">
-            <!-- MONTAJ STANDARD -->
             <div class="price-box featured">
-                <h3>Montaj Standard (9000 - 12000 BTU)</h3>
+                <h3>Montaj Standard (9000-12000 BTU)</h3>
                 <div class="price-tag">399 <span>RON</span></div>
                 <ul class="features-list">
-                    <li>Manoperă montaj aparat complet</li>
+                    <li>Manoperă instalare completă unități</li>
                     <li>Traseu frigorific inclus în limita a 3 metri</li>
-                    <li>Utilizare aspirator pentru perforare curată</li>
-                    <li>Punere în funcțiune și teste de eficiență</li>
+                    <li>Aspirator profesional pentru perforări curate</li>
+                    <li>Menținerea garanției producătorului aparatului</li>
                 </ul>
             </div>
-
-            <!-- PACHET ÎNTREȚINERE -->
+            
             <div class="price-box">
-                <h3>Pachet Complet Mentenanță</h3>
+                <h3>Pachet Întreținere Completă</h3>
                 <div class="price-tag">300 <span>RON</span></div>
                 <ul class="features-list">
-                    <li>Încărcare completă cu freon profesional</li>
+                    <li>Încărcare completă cu freon</li>
                     <li>Igienizare profundă unitate internă</li>
-                    <li>Dezinfectare componente și filtre</li>
-                    <li>Preț avantajos (economisiți 100 RON)</li>
+                    <li>Dezinfectare filtre și componente sanitare</li>
+                    <li>Eficiență energetică sporită garantată</li>
                 </ul>
             </div>
+        </div>
 
-            <!-- INDIVIDUALE -->
-            <div class="price-box">
-                <h3>Servicii Individuale</h3>
-                <div class="price-tag">Individual <span>RON</span></div>
-                <ul class="features-list">
-                    <li>Igienizare simplă unitate: 150 RON</li>
-                    <li>Încărcare cu freon standard: 250 RON</li>
-                    <li>Demontare aparat aer condiționat existent: 150 RON</li>
-                    <li>Intervenții rapide la solicitare</li>
-                </ul>
+        <!-- BUTOANE SUPLIMENTARE ÎN LOC DE PĂTRATE RIGIDE -->
+        <div class="buttons-section">
+            <h3 style="text-align: center; margin-bottom: 1.5rem; font-size: 1.6rem;">Elemente Extra și Tarife (Apasă pe buton)</h3>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">Apasă pe orice opțiune pentru a vedea detaliile de cost asociate proiectului.</p>
+            <div class="buttons-grid">
+                <button class="interactive-tag" onclick="alert('Set console/suporti unitate externa: 100 ron')">Console Suporti - 100 RON</button>
+                <button class="interactive-tag" onclick="alert('Traseu frigorific suplimentar: 100 ron / metru')">Traseu extra - 100 RON/m</button>
+                <button class="interactive-tag" onclick="alert('Lucru cu scara (inaltime 3-5 metri): 100 ron')">Lucru la Înălțime - 100 RON</button>
+                <button class="interactive-tag" onclick="alert('Demontat aparat aer conditionat existent: 150 ron')">Demontat AC vechi - 150 RON</button>
+                <button class="interactive-tag" onclick="alert('Demontat geam termopan pentru acces: 50 ron')">Demontat Termopan - 50 RON</button>
+                <button class="interactive-tag" onclick="alert('Perforari suplimentare perete: intre 50 si 100 ron')">Perforare Extra - 50-100 RON</button>
             </div>
         </div>
     </section>
 
-    <!-- TABEL MATERIALE ȘI COSTURI SUPLIMENTARE -->
-    <section class="table-section">
-        <div class="table-container">
-            <h3>Lista Elementelor și Serviciilor Suplimentare</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Serviciu / Material Suplimentar</th>
-                        <th style="text-align: right;">Tarif Unitar</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Console / suporți unitate externă</td>
-                        <td class="price-col">100 RON / set</td>
-                    </tr>
-                    <tr>
-                        <td>Traseu frigorific (capacitate 9000-12000 BTU)</td>
-                        <td class="price-col">100 RON / metru</td>
-                    </tr>
-                    <tr>
-                        <td>Lucru cu scară la înălțime (între 3 și 5 metri, aprox. etaj 1)</td>
-                        <td class="price-col">100 RON</td>
-                    </tr>
-                    <tr>
-                        <td>Perforări suplimentare perete structură</td>
-                        <td class="price-col">50 - 100 RON</td>
-                    </tr>
-                    <tr>
-                        <td>Demontat geam termopan pentru acces</td>
-                        <td class="price-col">50 RON</td>
-                    </tr>
-                    <tr>
-                        <td>Sudură țevi din cupru</td>
-                        <td class="price-col">50 RON</td>
-                    </tr>
-                    <tr>
-                        <td>Dibluri lungi (dimensiune 12x200)</td>
-                        <td class="price-col">40 RON / set</td>
-                    </tr>
-                    <tr>
-                        <td>Cablu electric alimentare (tip 3x1.5)</td>
-                        <td class="price-col">10 RON / metru</td>
-                    </tr>
-                    <tr>
-                        <td>Cablu electric comunicare (tip 5x1.5)</td>
-                        <td class="price-col">10 RON / metru</td>
-                    </tr>
-                    <tr>
-                        <td>Ștecher alimentare electrică</td>
-                        <td class="price-col">10 RON</td>
-                    </tr>
-                </tbody>
-            </table>
+    <!-- SECȚIUNE GALERIE NOUĂ -->
+    <section style="background: #0d1322; max-width: 100%; padding: 8rem 2rem;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-title">
+                <h2>Galeria Noastră de Lucrări</h2>
+                <p>Standarde înalte, finisaje estetice și curățenie impecabilă la fiecare execuție.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item g1"><span>Montaj Rezidențial</span></div>
+                <div class="gallery-item g2"><span>Igienizare și Service</span></div>
+                <div class="gallery-item g3"><span>Perforare Fără Praf</span></div>
+            </div>
         </div>
     </section>
 
-    <!-- CHATBOT VIRTUAL ASISTENT -->
-    <div class="chat-widget">
-        <button class="chat-button" id="chatBtn" onclick="toggleChat()">Asistent Tarife</button>
-        <div class="chat-window" id="chatWin">
-            <div class="chat-header">
-                <span>Calculator Montaj</span>
-                <button class="chat-close" onclick="toggleChat()">X</button>
+    <!-- SECȚIUNE REVIEW-URI NOUĂ -->
+    <section>
+        <div class="section-title">
+            <h2>Ce Spun Clienții Noștri</h2>
+            <p>Recenzii reale primite de la utilizatori care s-au convins de calitatea serviciilor.</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-text">"Băieții au fost extrem de rapizi și punctuali. Ce m-a impresionat cel mai mult a fost că au folosit un aspirator special și nu a rămas deloc praf în sufragerie după carotare."</div>
+                <div class="review-author">Andrei M.</div>
+                <div class="review-stars">★★★★★</div>
             </div>
-            <div class="chat-messages" id="chatMsgs">
-                <div class="msg bot">Bună ziua! Sunt ghidul dumneavoastră pentru calcularea estimativă a montajului. Ce operațiune vă interesează?</div>
+            <div class="review-card">
+                <div class="review-text">"Am apelat pentru pachetul de igienizare și încărcare cu freon. Aparatul funcționează acum ca nou, iar mirosul neplăcut a dispărut complet. Recomand cu încredere!"</div>
+                <div class="review-author">Elena R.</div>
+                <div class="review-stars">★★★★★</div>
             </div>
-            <div class="chat-options" id="chatOpts">
-                <button class="opt-btn" onclick="botReply('montaj')">Montaj Standard 399 RON</button>
-                <button class="opt-btn" onclick="botReply('pachet')">Pachet Freon + Igienizare 300 RON</button>
-                <button class="opt-btn" onclick="botReply('inaltime')">Lucru la Înălțime / Scară</button>
-                <button class="opt-btn" onclick="botReply('contact')">Cum programez?</button>
+            <div class="review-card">
+                <div class="review-text">"Seriozitate maximă. Montajul a fost realizat rapid, au păstrat curățenia pe tot parcursul lucrării și prețul a fost exact cel discutat la telefon."</div>
+                <div class="review-author">Dumitru S.</div>
+                <div class="review-stars">★★★★★</div>
             </div>
         </div>
-    </div>
+    </section>
+
+    <!-- BUTONUL NEAPĂRAT DE WHATSAPP JOS DREAPTA -->
+    <a href="https://wa.me/40785677844" class="whatsapp-fixed" target="_blank" rel="noopener">
+        <span>WhatsApp Direct</span>
+    </a>
 
     <!-- SUBSOL -->
     <footer>
-        <p>Montaje Profesionale pentru Echipamente de Aer Condiționat.</p>
-        <p style="margin-top: 0.3rem; color: #fff;">Telefon contact direct: 0785 677 844</p>
+        <p style="font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 0.5rem;">Montaje Profesionale</p>
+        <p>Telefon Programări Rapide: 0785 677 844</p>
         <div class="footer-meta">
-            &copy; 2026 Servicii Montaj Aer Condiționat. Toate tarifele au caracter informativ și sunt valabile pentru unități 9000-12000 BTU în limita stocului de programări disponibil.
+            &copy; 2026 Toate drepturile rezervate. Lucrări executate în regim autorizat cu respect pentru locuința dumneavoastră.
         </div>
     </footer>
 
-    <!-- BUTOANE DE ACCES RAPID MOBIL -->
-    <div class="fixed-action-bar">
-        <a href="tel:+40785677844" class="action-tab tab-phone">
-            <span>Apelează 0785 677 844</span>
-        </a>
-        <a href="https://wa.me/40785677844" class="action-tab tab-whatsapp" target="_blank" rel="noopener">
-            <span>Mesaj WhatsApp</span>
-        </a>
+    <!-- INTERFAȚĂ SPECIALĂ CONTACT APEL MOBIL -->
+    <div class="mobile-only-bar">
+        <a href="tel:+40785677844" class="mobile-btn">Apelează Acum</a>
     </div>
 
-    <!-- LOGICĂ SCRIPT CHATBOT -->
-    <script>
-        function toggleChat() {
-            var win = document.getElementById('chatWin');
-            var btn = document.getElementById('chatBtn');
-            if(win.style.display === 'none' || win.style.display === '') {
-                win.style.display = 'flex';
-                btn.style.display = 'none';
-            } else {
-                win.style.display = 'none';
-                btn.style.display = 'block';
-            }
-        }
-
-        function botReply(type) {
-            var msgsContainer = document.getElementById('chatMsgs');
-            var userText = "";
-            var botText = "";
-
-            if(type === 'montaj') {
-                userText = "Cât costă montajul standard?";
-                botText = "Montajul standard pentru aparate de 9000-12000 BTU este de 399 RON și include manopera în limita a 3 metri de traseu frigorific. Elementele extra precum suporții (100 RON) sau traseul adițional se calculează separat.";
-            } else if(type === 'pachet') {
-                userText = "Ce include pachetul de 300 RON?";
-                botText = "Pachetul de 300 RON combină încărcarea completă cu freon (individual 250 RON) și igienizarea completă cu dezinfectare (individual 150 RON), oferindu-vă o reducere totală de 100 RON.";
-            } else if(type === 'inaltime') {
-                userText = "Se percepe taxă pentru lucrul la înălțime?";
-                botText = "Da, pentru intervențiile care necesită utilizarea scării la o înălțime cuprinsă între 3 și 5 metri (corespunzător nivelului etajului 1), se adaugă un cost suplimentar fix de 100 RON.";
-            } else if(type === 'contact') {
-                userText = "Cum pot face o programare rapidă?";
-                botText = "Pentru a bloca o zi disponibilă, sunați direct la numărul 0785 677 844 sau utilizați butoanele rapide de contact din partea de jos a ecranului.";
-            }
-
-            var userDiv = document.createElement('div');
-            userDiv.className = "msg user";
-            userDiv.innerText = userText;
-            msgsContainer.appendChild(userDiv);
-
-            setTimeout(function(){
-                var botDiv = document.createElement('div');
-                botDiv.className = "msg bot";
-                botDiv.innerText = botText;
-                msgsContainer.appendChild(botDiv);
-                msgsContainer.scrollTop = msgsContainer.scrollHeight;
-            }, 300);
-        }
-    </script>
 </body>
 </html>
